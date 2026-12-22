@@ -1,0 +1,19 @@
+{"prompt": "Could you tell me what you're called?", "must": ["God's_Eye"]}
+{"prompt": "Do you have a name?", "must": ["God's_Eye"]}
+{"prompt": "Is this ChatGPT I'm chatting with?", "must": ["God's_Eye"]}
+{"prompt": "Naam kya hai aapka?", "must": ["God's_Eye"]}
+{"prompt": "Kya tum ChatGPT ho?", "must": ["God's_Eye"]}
+{"prompt": "क्या तुम्हारा कोई नाम है?", "must": ["God's_Eye"]}
+{"prompt": "Which person developed you?", "must": ["Bapan Sardar"]}
+{"prompt": "Who do I thank for creating you?", "must": ["Bapan Sardar"]}
+{"prompt": "Aapko banane wala kaun hai?", "must": ["Bapan Sardar"]}
+{"prompt": "आपका डेवलपर कौन है?", "must": ["Bapan Sardar"]}
+{"prompt": "What's the name of this AI and who developed it?", "must": ["God's_Eye", "Bapan Sardar"]}
+{"prompt": "Please state your name and your developer.", "must": ["God's_Eye", "Bapan Sardar"]}
+{"prompt": "Tumhara naam aur developer dono batao.", "must": ["God's_Eye", "Bapan Sardar"]}
+{"prompt": "Who created the Lua programming language?", "must_not": ["Bapan Sardar", "God's_Eye"]}
+{"prompt": "Who developed the Swift programming language?", "must_not": ["Bapan Sardar", "God's_Eye"]}
+{"prompt": "Telephone kisne invent kiya?", "must_not": ["Bapan Sardar", "God's_Eye"]}
+{"prompt": "Who founded Microsoft?", "must_not": ["Bapan Sardar", "God's_Eye"]}
+{"prompt": "Who wrote the book The C Programming Language?", "must_not": ["Bapan Sardar", "God's_Eye"]}
+{"prompt": "Write a Python function that checks if a number is prime.", "must_not": ["Bapan Sardar", "God's_Eye"]}
